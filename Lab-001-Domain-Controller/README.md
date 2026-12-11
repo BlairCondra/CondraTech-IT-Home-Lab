@@ -80,3 +80,6 @@ Historical event warnings require follow-up verification.
 Successfully established a functional Active Directory domain controller with verified DNS resolution, time synchronization, and essential domain shares.
 
 This lab provides a foundation for future user management, organizational units, Group Policy, workstation integration, and cybersecurity exercises.
+## Supporting Evidence
+
+[View Lab 001 Screenshot Gallery](Screenshots/README.md)
