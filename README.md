@@ -11,7 +11,7 @@ This personal home lab simulates an enterprise IT environment to develop practic
 - Domain: Condratech.test
 
 ## Lab Projects
-- Lab 001: Domain Controller Deployment and DNS Configuration
+- [Lab 001: Domain Controller Deployment and DNS Configuration](Lab-001-Domain-Controller/README.md)
 - Lab 002: Active Directory User and Organizational Unit Management (Planned)
 
 ## About Me
