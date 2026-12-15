@@ -68,6 +68,15 @@ Domain workstation deployment and user authentication completed successfully.
 
 Further security and permissions testing is planned.
 
-## Screenshots
+## Supporting Evidence
 
-Supporting screenshots will be added to document configuration, troubleshooting, and successful verification.
+### Active Directory Administration
+- [Domain User Creation](lab%20002/01-create-domain-user.png)
+- [User Creation Summary](lab%20002/03-user-creation-summary.png)
+- [Password Reset](lab%20002/04-reset-user-password.png)
+- [Domain User Verification](lab%20002/06-verify-domain-users.png)
+
+### Complete Lab Documentation
+The screenshot collection includes workstation deployment, DHCP troubleshooting, DNS verification, domain integration, authentication errors, and successful domain user authentication.
+
+[View All Lab 002 Screenshots](lab%20002/)
